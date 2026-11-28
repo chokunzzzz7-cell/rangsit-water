@@ -1,10 +1,10 @@
 {
-  "ok": true,
-  "note": "",
+  "ok": false,
+  "note": "Camera error: Response status code does not indicate success: 404 (Not Found).",
   "level": "green",
   "pending": null,
   "changed_at": "2026-11-27T05:59:13\u002B00:00",
-  "checked_at": "2026-11-28T14:02:59\u002B00:00",
+  "checked_at": "2026-11-28T21:40:52\u002B00:00",
   "fractions": {
     "red": 0.96,
     "orange": 0.94,
