@@ -2,13 +2,13 @@
   "ok": true,
   "note": "",
   "level": "green",
-  "pending": null,
+  "pending": "red",
   "changed_at": "2026-11-27T05:59:13\u002B00:00",
-  "checked_at": "2026-12-05T04:46:42\u002B00:00",
+  "checked_at": "2026-12-05T13:52:09\u002B00:00",
   "fractions": {
-    "red": 0.99,
-    "orange": 0.96,
-    "yellow": 0.93
+    "red": 0.18,
+    "orange": 0.94,
+    "yellow": 0.94
   },
   "history": [
     {
@@ -41,6 +41,10 @@
     },
     {
       "t": "2026-12-05T04:46:42\u002B00:00",
+      "level": "green"
+    },
+    {
+      "t": "2026-12-05T13:52:09\u002B00:00",
       "level": "green"
     }
   ]
