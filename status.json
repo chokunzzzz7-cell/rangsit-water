@@ -1,10 +1,10 @@
 {
   "ok": false,
-  "note": "Camera error: Response status code does not indicate success: 404 (Not Found).",
+  "note": "Camera error: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing.",
   "level": "green",
   "pending": "yellow",
   "changed_at": "2026-11-27T05:59:13\u002B00:00",
-  "checked_at": "2026-12-07T23:24:42\u002B00:00",
+  "checked_at": "2026-12-08T08:25:57\u002B00:00",
   "fractions": {
     "red": 0.98,
     "orange": 0.99,
