@@ -4,11 +4,11 @@
   "level": "green",
   "pending": null,
   "changed_at": "2026-11-27T05:59:13\u002B00:00",
-  "checked_at": "2026-12-12T08:37:14\u002B00:00",
+  "checked_at": "2026-12-13T00:32:15\u002B00:00",
   "fractions": {
-    "red": 0.78,
-    "orange": 0.97,
-    "yellow": 0.76
+    "red": 1,
+    "orange": 0.98,
+    "yellow": 0.79
   },
   "history": [
     {
@@ -69,6 +69,10 @@
     },
     {
       "t": "2026-12-12T08:37:14\u002B00:00",
+      "level": "green"
+    },
+    {
+      "t": "2026-12-13T00:32:15\u002B00:00",
       "level": "green"
     }
   ]
