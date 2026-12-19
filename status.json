@@ -1,13 +1,13 @@
 {
-  "ok": false,
-  "note": "Camera error: Response status code does not indicate success: 404 (Not Found).",
+  "ok": true,
+  "note": "",
   "level": "green",
   "pending": null,
   "changed_at": "2026-12-16T18:18:23\u002B00:00",
-  "checked_at": "2026-12-18T22:26:50\u002B00:00",
+  "checked_at": "2026-12-19T01:31:59\u002B00:00",
   "fractions": {
-    "red": 0.53,
-    "orange": 0.94,
+    "red": 1,
+    "orange": 0.96,
     "yellow": 0.94
   },
   "history": [
@@ -101,6 +101,10 @@
     },
     {
       "t": "2026-12-17T22:26:51\u002B00:00",
+      "level": "green"
+    },
+    {
+      "t": "2026-12-19T01:31:59\u002B00:00",
       "level": "green"
     }
   ]
